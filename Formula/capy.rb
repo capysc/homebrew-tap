@@ -1,8 +1,8 @@
 class Capy < Formula
   desc "End-to-end encrypted environment variables for your team"
   homepage "https://docs.capy.sc"
-  url "https://registry.npmjs.org/@capysc/cli/-/cli-0.9.17.tgz"
-  sha256 "4c6e5899bf4206a936f9fba1595f618e21a7d7eea5552dbb109580a5c7f8dccb"
+  url "https://registry.npmjs.org/@capysc/cli/-/cli-0.9.20.tgz"
+  sha256 "4862f4613fcff4911a1bcc4e98d0dccbb99c098da3301a4f3a6dc87a9662505c"
   license "AGPL-3.0-only"
 
   depends_on "node"
